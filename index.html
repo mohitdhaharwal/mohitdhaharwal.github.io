@@ -183,7 +183,7 @@ const PROJECTS = [
         <h2 id="aboutName"></h2>
       </div>
       <div>
-        <p class="small" id="about" style="font-size:17px"></p>
+        <p class="small" id="aboutText" style="font-size:17px"></p>
         <div class="skills" id="skills"></div>
       </div>
     </div>
@@ -223,7 +223,7 @@ const PROJECTS = [
   $("giant").textContent = ME.bigWord;
   $("statement").innerHTML = ME.statement.split("|").join("<br>");
   $("aboutName").innerHTML = ME.name.split(" ").join("<br>");
-  $("about").textContent = ME.about;
+  $("aboutText").textContent = ME.about;
   $("skills").innerHTML = ME.skills.map(s => `<span>${s}</span>`).join("");
   $("mail").textContent = ME.email; $("mail").href = "mailto:" + ME.email;
   $("phone").textContent = ME.phone;
