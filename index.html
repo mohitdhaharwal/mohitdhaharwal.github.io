@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<!-- ================================================================
+     ✏️  EDIT YOUR DETAILS BELOW  (only change text inside "quotes")
+     ================================================================ -->
+<script>
+const SITE = {
+  name: "Your Name",
+  roles: ["Web Developer", "UI Designer", "Creative Thinker"],
+  tagline: "I design and build clean, fast and beautiful things for the internet.",
+  status: "Available for work · Based in India",
+  accent: "#7c5cff",          // main color — try "#ff4d6d", "#00d4aa", "#ff9f1c"
+  resume: "",                 // link to your resume PDF, or leave "" to hide the button
+
+  about: [
+    "Hi! I'm a self-driven creator who loves turning ideas into real, useful products. I care about the small details that make something feel polished.",
+    "When I'm not working, you'll find me exploring new design trends, learning new tools, or sketching my next big idea."
+  ],
+
+  stats: [
+    { number: "2+",  label: "Years of experience" },
+    { number: "15+", label: "Projects completed" },
+    { number: "10+", label: "Happy clients" }
+  ],
+
+  skills: ["HTML", "CSS", "JavaScript", "React", "Figma", "UI/UX", "Python", "Canva", "Photoshop", "Git"],
+
+  projects: [
+    {
+      title: "Project One",
+      description: "A short description of what this project is, what problem it solves, and your role in it.",
+      tags: ["Web Design", "React"],
+      link: "",               // e.g. "https://myproject.com" (leave "" if none)
+      image: ""               // e.g. "project1.jpg" (leave "" for a colorful placeholder)
+    },
+    {
+      title: "Project Two",
+      description: "Another project you are proud of. Keep it to one or two sentences.",
+      tags: ["Branding", "Figma"],
+      link: "",
+      image: ""
+    },
+    {
+      title: "Project Three",
+      description: "Show off your best work here — results, numbers, or what you learned.",
+      tags: ["Mobile App", "UI/UX"],
+      link: "",
+      image: ""
+    }
+  ],
+
+  contactText: "Have a project in mind or just want to say hi? My inbox is always open.",
+  email: "you@example.com",
+
+  socials: [
+    { name: "GitHub",    url: "https://github.com/yourusername" },
+    { name: "LinkedIn",  url: "https://linkedin.com/in/yourusername" },
+    { name: "Instagram", url: "https://instagram.com/yourusername" }
+  ]
+};
+</script>
+<!-- ================================================================
+     ✋  STOP EDITING HERE — everything below is the design
+     ================================================================ -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+:root{--accent:#7c5cff;--bg:#0a0a0f;--card:rgba(255,255,255,.04);--border:rgba(255,255,255,.09);--text:#ececf2;--muted:#9a9aab}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+
+/* background */
+.bg{position:fixed;inset:0;z-index:-2;overflow:hidden}
+.blob{position:absolute;width:520px;height:520px;border-radius:50%;filter:blur(120px);opacity:.35;animation:float 18s ease-in-out infinite}
+.b1{background:var(--accent);top:-160px;left:-120px}
+.b2{background:#00d4ff;bottom:-220px;right:-160px;animation-delay:-9s}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:60px 60px;-webkit-mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%)}
+@keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(120px,80px) scale(1.15)}}
+.spot{position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(600px circle at var(--x,50%) var(--y,30%),rgba(255,255,255,.06),transparent 40%)}
+
+/* nav */
+nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:min(1100px,92%);display:flex;justify-content:space-between;align-items:center;padding:12px 22px;background:rgba(15,15,22,.6);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--border);border-radius:999px;z-index:10}
+.logo{font-family:'Space Grotesk';font-weight:700;font-size:1.15rem}
+.logo span{color:var(--accent)}
+.links{display:flex;gap:28px;font-size:.92rem;color:var(--muted)}
+.links a{transition:.3s}.links a:hover{color:var(--text)}
+@media(max-width:600px){.links{gap:16px;font-size:.85rem}}
+
+/* layout */
+section{width:min(1100px,92%);margin:0 auto;padding:120px 0}
+.label{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:12px;font-weight:600}
+h2{font-family:'Space Grotesk';font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;margin-bottom:44px;letter-spacing:-.02em}
+
+/* hero */
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:140px}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border:1px solid var(--border);border-radius:999px;font-size:.85rem;color:var(--muted);width:fit-content;margin-bottom:28px;background:var(--card)}
+.dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 12px #22c55e;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.hero h1{font-family:'Space Grotesk';font-size:clamp(3rem,10vw,7rem);line-height:.95;letter-spacing:-.04em;background:linear-gradient(135deg,#fff 30%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:6px}
+.role{font-family:'Space Grotesk';font-size:clamp(1.2rem,3vw,1.8rem);margin:18px 0 16px;color:var(--text);min-height:1.6em}
+.caret{display:inline-block;width:2px;height:1em;background:var(--accent);margin-left:4px;vertical-align:-.12em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.tagline{max-width:560px;color:var(--muted);font-size:1.1rem;margin-bottom:36px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:14px 26px;border-radius:999px;font-weight:600;font-size:.95rem;transition:.3s;border:1px solid var(--border)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 10px 40px -10px var(--accent)}
+.btn:hover{transform:translateY(-3px)}
+.btn.ghost:hover{background:var(--card);border-color:var(--muted)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:60px;align-items:start}
+.about-grid p{color:var(--muted);font-size:1.08rem;margin-bottom:18px}
+.stats{display:grid;gap:16px}
+.stat{padding:24px 28px;border:1px solid var(--border);border-radius:20px;background:var(--card);transition:.3s}
+.stat:hover{border-color:var(--accent)}
+.stat strong{font-family:'Space Grotesk';font-size:2.4rem;display:block;line-height:1.1}
+.stat span{color:var(--muted);font-size:.9rem}
+@media(max-width:800px){.about-grid{grid-template-columns:1fr;gap:30px}}
+
+/* skills marquee */
+.marquee{overflow:hidden;padding:30px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);-webkit-mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent);mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
+.track{display:flex;gap:16px;padding-right:16px;width:max-content;animation:scroll 30s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.skill{padding:12px 26px;border:1px solid var(--border);border-radius:999px;background:var(--card);white-space:nowrap;font-family:'Space Grotesk';font-size:1.05rem}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:24px}
+.card{border:1px solid var(--border);border-radius:24px;overflow:hidden;background:var(--card);transition:transform .4s,border-color .4s,box-shadow .4s,opacity .9s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-8px);border-color:var(--accent);box-shadow:0 20px 60px -20px var(--accent)}
+.thumb{aspect-ratio:16/10;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.card:hover .thumb img{transform:scale(1.06)}
+.ph{width:100%;height:100%;display:grid;place-items:center;font-family:'Space Grotesk';font-size:4.5rem;font-weight:700;color:rgba(255,255,255,.92)}
+.card-body{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card h3{font-family:'Space Grotesk';font-size:1.35rem}
+.card p{color:var(--muted);font-size:.95rem;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:.75rem;padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.07);color:var(--muted)}
+.more{color:var(--accent);font-weight:600;font-size:.9rem}
+
+/* contact */
+.contact{text-align:center}
+.contact h2{font-size:clamp(2.4rem,7vw,5rem);margin-bottom:20px}
+.contact p{color:var(--muted);margin:0 auto 36px;font-size:1.1rem;max-width:520px}
+.email{display:inline-block;font-family:'Space Grotesk';font-size:clamp(1rem,3vw,1.5rem);padding:18px 36px;border-radius:999px;border:1px solid var(--accent);transition:.3s;word-break:break-all}
+.email:hover{background:var(--accent);box-shadow:0 10px 50px -10px var(--accent)}
+.socials{display:flex;justify-content:center;gap:28px;margin-top:40px;flex-wrap:wrap}
+.socials a{color:var(--muted);transition:.3s}.socials a:hover{color:var(--accent)}
+footer{text-align:center;padding:40px 0;color:var(--muted);font-size:.85rem;border-top:1px solid var(--border)}
+
+/* scroll animations */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s ease}
+.reveal.show{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+
+<body>
+<div class="bg"><div class="blob b1"></div><div class="blob b2"></div><div class="grid"></div></div>
+<div class="spot" id="spot"></div>
+
+<nav>
+  <a href="#top" class="logo" id="logo"></a>
+  <div class="links"><a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a></div>
+</nav>
+
+<section class="hero" id="top">
+  <div class="pill reveal"><span class="dot"></span><span id="status"></span></div>
+  <h1 class="reveal" id="name"></h1>
+  <div class="role reveal"><span id="typed"></span><span class="caret"></span></div>
+  <p class="tagline reveal" id="tagline"></p>
+  <div class="btns reveal" id="btns"></div>
+</section>
+
+<section id="about">
+  <div class="label reveal">About me</div>
+  <h2 class="reveal">A little about who I am.</h2>
+  <div class="about-grid">
+    <div class="reveal" id="about-text"></div>
+    <div class="stats reveal" id="stats"></div>
+  </div>
+</section>
+
+<div class="marquee reveal"><div class="track" id="skills"></div></div>
+
+<section id="work">
+  <div class="label reveal">Selected work</div>
+  <h2 class="reveal">Things I've built.</h2>
+  <div class="projects" id="projects"></div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="label reveal">Contact</div>
+  <h2 class="reveal">Let's work<br>together.</h2>
+  <p class="reveal" id="contact-text"></p>
+  <a class="email reveal" id="email"></a>
+  <div class="socials reveal" id="socials"></div>
+</section>
+
+<footer id="footer"></footer>
+
+<script>
+const $ = id => document.getElementById(id);
+document.documentElement.style.setProperty('--accent', SITE.accent);
+document.title = SITE.name + " — Portfolio";
+
+const initials = SITE.name.trim().split(/\s+/).map(w => w[0]).join("").slice(0, 2).toUpperCase();
+$("logo").innerHTML = initials + "<span>.</span>";
+$("status").textContent = SITE.status;
+$("name").textContent = SITE.name;
+$("tagline").textContent = SITE.tagline;
+$("btns").innerHTML =
+  `<a href="#work" class="btn primary">See my work</a>
+   <a href="#contact" class="btn ghost">Get in touch</a>` +
+  (SITE.resume ? `<a href="${SITE.resume}" target="_blank" rel="noopener" class="btn ghost">Resume ↗</a>` : "");
+
+$("about-text").innerHTML = SITE.about.map(p => `<p>${p}</p>`).join("");
+$("stats").innerHTML = SITE.stats.map(s => `<div class="stat"><strong>${s.number}</strong><span>${s.label}</span></div>`).join("");
+
+const skillHTML = SITE.skills.map(s => `<span class="skill">${s}</span>`).join("");
+$("skills").innerHTML = skillHTML + skillHTML;
+
+$("projects").innerHTML = SITE.projects.map((p, i) => {
+  const hue = (i * 67 + 250) % 360;
+  const thumb = p.image
+    ? `<img src="${p.image}" alt="${p.title}" loading="lazy">`
+    : `<div class="ph" style="background:linear-gradient(135deg,hsl(${hue} 70% 50%),hsl(${hue + 40} 80% 22%))">${p.title.charAt(0)}</div>`;
+  const open = p.link ? `<a href="${p.link}" target="_blank" rel="noopener"` : `<div`;
+  const close = p.link ? `</a>` : `</div>`;
+  return `${open} class="card reveal" style="transition-delay:${(i % 3) * 0.1}s">
+      <div class="thumb">${thumb}</div>
+      <div class="card-body">
+        <h3>${p.title}</h3>
+        <p>${p.description}</p>
+        <div class="tags">${p.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div>
+        ${p.link ? `<span class="more">View project →</span>` : ""}
+      </div>
+    ${close}`;
+}).join("");
+
+$("contact-text").textContent = SITE.contactText;
+$("email").href = "mailto:" + SITE.email;
+$("email").textContent = SITE.email;
+$("socials").innerHTML = SITE.socials.map(s => `<a href="${s.url}" target="_blank" rel="noopener">${s.name} ↗</a>`).join("");
+$("footer").textContent = `© ${new Date().getFullYear()} ${SITE.name}. All rights reserved.`;
+
+/* typing effect */
+(function type() {
+  const el = $("typed"), roles = SITE.roles;
+  if (!roles.length) return;
+  let r = 0, c = 0, del = false;
+  (function tick() {
+    const word = roles[r];
+    el.textContent = word.slice(0, c);
+    if (!del && c < word.length) { c++; setTimeout(tick, 90); }
+    else if (!del) { del = true; setTimeout(tick, 1500); }
+    else if (c > 0) { c--; setTimeout(tick, 45); }
+    else { del = false; r = (r + 1) % roles.length; setTimeout(tick, 300); }
+  })();
+})();
+
+/* scroll reveal */
+const io = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("show"); io.unobserve(e.target); }
+}), { threshold: 0.12 });
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+/* mouse spotlight */
+window.addEventListener("pointermove", e => {
+  $("spot").style.setProperty("--x", e.clientX + "px");
+  $("spot").style.setProperty("--y", e.clientY + "px");
+});
+</script>
+</body>
+</html>
