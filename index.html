@@ -242,9 +242,9 @@ const PROJECTS = [
 
   // make the giant word fill the full width
   function fit() {
-    const g = $("giant"); g.style.fontSize = "100px";
-    const w = g.parentElement.clientWidth;
-    g.style.fontSize = (100 * w / g.scrollWidth * 0.99) + "px";
+    const g = $("giant"); g.style.fontSize = "100px"; g.style.width = "max-content";
+    const w = g.parentElement.clientWidth, tw = g.getBoundingClientRect().width;
+    g.style.width = ""; g.style.fontSize = (100 * w / tw * 0.98) + "px";
   }
   document.fonts.ready.then(fit); addEventListener("resize", fit); fit();
 
