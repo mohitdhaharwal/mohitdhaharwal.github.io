@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mohit Dhaharwal — Graphic Designer</title>
-<meta name="description" content="Mohit Dhaharwal, graphic designer obsessed with posters.">
+<meta name="description" content="Mohit Dhaharwal, graphic designer based in India.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -19,50 +19,57 @@ const ME = {
   bigWord:   "mohit",                          // the giant word on the home screen
   role:      "Graphic Designer",
   location:  "Based in India",
-  instagram: "graphicmohitdhaharwal",          // your Instagram username (no @)
+  instagram: "graphicmohitdhaharwal",          // work Instagram (no @)
+  instagram2:"totallynotmohitt",               // personal Instagram (no @), or "" to hide
   email:     "",                               // add your email here, or leave "" to hide
   accent:    "#1a1aff",                        // the dot colour
 
-  intro: "Graphic designer. Poster obsessive. I make the kind of posters people screenshot, share and actually show up for.",
+  intro: "Graphic designer based in India. Really into posters: the kind people stop scrolling for, screenshot and actually show up to.",
 
-  introMore: "Most of my work lives on walls, feeds and phone screens: event posters, campaign drops and social creatives for brands and communities that want to be noticed. Bold type, loud colour, and an idea in every frame.",
+  introMore: "I design posters and social creatives for events, run clubs and brands. Bold type, loud colour and one clear idea in every frame.",
 
   statement: "POSTERS THAT|MAKE PEOPLE|SHOW UP.",
 
-  about: "I'm Mohit, a graphic designer who is really into posters. I've designed hundreds of them: run-club events across Delhi, Mumbai, Bangalore and Ladakh, afterparties, training plans, brand collabs and merch. For me a poster has one job: stop the scroll in half a second, then make you want to be there. I love experimenting with type, texture, pixel grids and colour until a poster feels like it has its own personality.",
+  about: "I'm Mohit, a graphic designer who is really into posters. Most of my work is event posters and campaign creatives for runs, parties and brand collabs across Delhi, Gurugram, Mumbai and Bangalore. I like every poster to have its own personality, so I keep experimenting with type, texture, pixel fonts and colour until it feels right. A good poster has one job: stop the scroll, then make you want to be there.",
 
   stats: [
     ["300+", "posters & creatives"],
-    ["5",    "cities designed for"],
-    ["1",    "obsession: posters"],
+    ["13",   "brands worked with"],
+    ["4",    "cities"],
   ],
 
-  skills: ["Poster Design", "Typography", "Event Campaigns", "Social Creatives", "Brand Identity", "Merch Design", "Photoshop", "Illustrator"],
+  skills: ["Poster Design", "Typography", "Social Media Creatives", "Event Campaigns", "Photoshop", "Illustrator"],
 };
 
 /* ---------------------------------------------------------------------
-   📁  YOUR WORK  (these become the sliding cards)
-   To ADD one: copy a whole line from { to }, paste it below, change the text.
+   ⭐  GROUP 1: MY PERSONAL FAVOURITES
+   📁  GROUP 2: BRANDS I'VE WORKED WITH
+   To ADD a poster: copy a whole line from { to }, paste it below, change the text.
    To REMOVE one: delete its line.
    image: upload the picture to GitHub, then write its exact file name.
    --------------------------------------------------------------------- */
 
-const PROJECTS = [
-  { title: "Peak Unravel",         tag: "Ladakh trip · Event series",  image: "work-01.jpg", text: "Part of a week-long poster series for a run trip to Ladakh. Pixel type and topo lines laid over real mountain photos." },
-  { title: "Julley In",            tag: "Ladakh trip · Teaser",        image: "work-02.jpg", text: "Teaser campaign for the Ladakh trip: a yak in the club tee, with the message spelled out one word per frame." },
-  { title: "9th Station",          tag: "Mumbai · Race afterparty",    image: "work-03.jpg", text: "Chunky type and electric-blue waves for a race afterparty. Built to feel loud before you even read it." },
-  { title: "Beyond 8",             tag: "Mumbai · Nightlife",          image: "work-04.jpg", text: "Pink liquid shapes cutting through party photos, with a minimal type system that lets the energy do the talking." },
-  { title: "Shakeout Run",         tag: "Mumbai · Marathon week",      image: "work-05.jpg", text: "Sunset photography, sharp red stars and heavy condensed type for a pre-marathon shakeout on the beach." },
-  { title: "VDHM 2.0",             tag: "Delhi · Training plan",       image: "work-06.jpg", text: "A pixel-block system for an 8-week half-marathon plan, flexible enough for calendars, dates and launch posts." },
-  { title: "What's Up Witches",    tag: "Delhi · Halloween run",       image: "work-07.jpg", text: "Blackletter type, a hand-drawn witch and full orange for a 3K Halloween night run." },
-  { title: "Shinobi Run 2.0",      tag: "Delhi · Themed run",          image: "work-08.jpg", text: "An anime-inspired 5K. Ornamental type and a warm orange palette with a ninja attitude." },
-  { title: "Sunday Supply",        tag: "Delhi · Brand collab",        image: "work-09.jpg", text: "Soft pinks and a big swooping S for a Sunday 5K with a lifestyle brand." },
-  { title: "Wellness Sundowner",   tag: "Delhi · Brand event",         image: "work-10.jpg", text: "An elegant script on olive tones for an evening wellness event with a tech brand." },
-  { title: "The Ritual",           tag: "Event · Wellness morning",    image: "work-11.jpg", text: "Warm gradients and flowing script that feel like early morning light." },
-  { title: "Bhag Lore",            tag: "Bangalore · Chapter one",     image: "work-12.jpg", text: "A deep-green, cinematic poster to launch the Bangalore chapter." },
-  { title: "Lodhi or Lame",        tag: "Delhi · Community run",       image: "work-13.jpg", text: "Distressed type and sky blue for a Sunday 5K in Lodhi Garden. The headline does the convincing." },
-  { title: "Black Test Run",       tag: "Delhi · Secret series",       image: "work-14.jpg", text: "A stripped-back black series for invite-only runs. Location: undisclosed." },
-  { title: "Sundowner Long Run",   tag: "Bangalore · Long run",        image: "work-15.jpg", text: "A burst graphic and tall condensed type for a 15K evening long run." },
+const FAVOURITES = [
+  { title: "Roxtar",            tag: "Hyrox simulation · Bangalore", image: "fav-1.jpg", text: "Pixel-outline type over a green duotone gym shot, with rings pulsing in the corners. It feels like a game loading screen, which is exactly the energy of a Hyrox day." },
+  { title: "Run Again",         tag: "Saturday run · Bangalore",     image: "fav-2.jpg", text: "Hot pink, a clean giant headline and tiny pixel details, with a dotted star wreath in the background. Simple, loud and impossible to miss in a feed." },
+  { title: "The Thankful Run",  tag: "Thanksgiving run · Bangalore", image: "fav-3.jpg", text: "Chunky pixel type over a crayon-style drawing of a long dinner table. Count your blessings, not your calories." },
+];
+
+const BRANDS = [
+  { title: "Meat Us at the Top",        brand: "Licious",                         image: "brand-01.jpg", text: "A climbing-wall event with a meaty pun. Rough brush type, doodled drumsticks and a bold red base." },
+  { title: "Bhag Premier League",       brand: "Licious × Premier League Park",   image: "brand-02.jpg", text: "A 6v6 football showdown in Delhi. India Gate cut out in deep pink over a stadium-lights photo." },
+  { title: "Gurugram Squad Run",        brand: "Beanly Coffee",                   image: "brand-03.jpg", text: "A runner built from cross-stitch marks, sipping into a coffee cup, on a soft blue gradient." },
+  { title: "Wellness Sundowner",        brand: "OPPO Find Xpress",                image: "brand-04.jpg", text: "Flowing script on soft olive tones for an evening wellness event at CityWalk, Delhi." },
+  { title: "Delhi Untamed",             brand: "Firefox Bikes",                   image: "brand-05.jpg", text: "Ride, run, ride. A torn-paper look that rips open into an old Delhi stepwell." },
+  { title: "Mumbai Miles Moshpit",      brand: "Rolling Loud India × Wellbeing Nutrition", image: "brand-06.jpg", text: "A 5K with a chance to win Rolling Loud tickets. Pixel type, paint splatter and a gritty Mumbai skyline." },
+  { title: "Shinobi Run 2.0",           brand: "MuscleBlaze",                     image: "brand-07.jpg", text: "A Naruto-style 5K. Ornamental type, pixel borders and a warm orange glow." },
+  { title: "Tap It to Win It",          brand: "Visa",                            image: "brand-08.jpg", text: "Huge pink type sinking into a Juhu beach sunrise, with ribbon shapes looping around it." },
+  { title: "9th Station",               brand: "PUMA × Wellbeing Nutrition",      image: "brand-09.jpg", text: "A Hyrox afterparty in Mumbai. Melted, chunky type and deep blue waves over race-day photos." },
+  { title: "Sunday Supply",             brand: "Public Supply",                   image: "brand-10.jpg", text: "A Hauz Khas 5K with post-run smoothies. Elegant serif, soft pinks and one big swooping S." },
+  { title: "The Ritual",                brand: "Wellness Club at Shangri-La",     image: "brand-11.jpg", text: "Run, ice bath and breathwork. A warm sunrise gradient with a big flowing script." },
+  { title: "After Party",               brand: "Wellbeing Nutrition (Hydrasalt)", image: "brand-12.jpg", text: "The Mumbai Half Marathon afterparty. Red pixel type, a photo grid and cracked black texture." },
+  { title: "Bhag Mumbai",               brand: "Wellbeing Nutrition (Hydrasalt)", image: "brand-13.jpg", text: "A Juhu beach run. Outlined pixel letters and a ring of tiny running horses." },
+  { title: "Bhag Bangalore",            brand: "Block Two Coffee",                image: "brand-14.jpg", text: "A giant soft runner silhouette with lime type, plus coffee on the house." },
 ];
 
 /* =====================================================================
@@ -110,6 +117,9 @@ const PROJECTS = [
   .track::after { content:""; flex:0 0 1px; }
   .slide { flex:0 0 auto; width:min(28vw, 40vh); cursor:zoom-in; }
   .hs-head h2 { font-size:clamp(30px,4vw,58px); }
+  .hs-head .label { margin-bottom:10px; }
+  .track.big .slide { width:min(34vw, 42vh); }
+  .hs + .hs { border-top:1px solid var(--line); }
   .slide .pic { aspect-ratio:4/5; overflow:hidden; background:#f1f1f1; }
   .slide img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .6s cubic-bezier(.2,.7,.2,1); }
   .slide:hover img { transform:scale(1.04); }
@@ -162,7 +172,7 @@ const PROJECTS = [
     .hero-top > div:empty { display:none; }
     section { padding:80px 0; }
     .hs { padding:0; }
-    .slide { width:72vw; }
+    .slide, .track.big .slide { width:72vw; }
     .intro-slide { width:60vw; }
     .stats { grid-template-columns:1fr 1fr 1fr; gap:14px; }
   }
@@ -172,7 +182,7 @@ const PROJECTS = [
 
 <header>
   <a href="#" class="logo" id="logo"></a>
-  <nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#work">Favourites</a><a href="#brands">Brands</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
   <span class="loc" id="loc"></span>
 </header>
 
@@ -180,7 +190,7 @@ const PROJECTS = [
   <div class="hero">
     <div class="hero-top">
       <p class="lead" id="intro"></p>
-      <p class="more"><span id="introMore"></span><br><a href="#work">See the work</a></p>
+      <p class="more"><span id="introMore"></span><br><a href="#work">See my work</a></p>
       <div></div>
     </div>
     <div class="giant" id="giant"></div>
@@ -194,14 +204,25 @@ const PROJECTS = [
   </section>
 </div>
 
-<section id="work" class="hs">
+<section id="work" class="hs" data-list="FAVOURITES" data-intro="My personal favourites. The posters I'd frame on my own wall.">
   <div class="hs-sticky">
     <div class="hs-head">
-      <h2>Selected<br>Work</h2>
-      <div class="hs-count"><b id="cur">01</b> / <span id="tot"></span></div>
+      <div><p class="label">01 — Personal favourites</p><h2>My<br>Favourites</h2></div>
+      <div class="hs-count"><b class="cur">01</b> / <span class="tot"></span></div>
     </div>
-    <div class="track" id="track"></div>
-    <div class="bar"><i id="bar"></i></div>
+    <div class="track big"></div>
+    <div class="bar"><i></i></div>
+  </div>
+</section>
+
+<section id="brands" class="hs" data-list="BRANDS" data-intro="Posters and campaigns I've designed for brand collaborations.">
+  <div class="hs-sticky">
+    <div class="hs-head">
+      <div><p class="label">02 — Brand collaborations</p><h2>Brands I've<br>Worked With</h2></div>
+      <div class="hs-count"><b class="cur">01</b> / <span class="tot"></span></div>
+    </div>
+    <div class="track"></div>
+    <div class="bar"><i></i></div>
   </div>
 </section>
 
@@ -265,32 +286,37 @@ const PROJECTS = [
   $("btns").innerHTML =
     `<a class="btn dark" href="https://ig.me/m/${ME.instagram}" target="_blank" rel="noopener">Send me a DM ↗</a>` +
     `<a class="btn" href="${ig}" target="_blank" rel="noopener">See more on Instagram ↗</a>` +
+    (ME.instagram2 ? `<a class="btn" href="https://www.instagram.com/${ME.instagram2}/" target="_blank" rel="noopener">Personal: @${ME.instagram2} ↗</a>` : "") +
     (ME.email ? `<a class="btn" href="mailto:${ME.email}">${ME.email}</a>` : "");
 
-  // ---- slides ----
+  // ---- slides (one slider per section) ----
   const pad = n => String(n).padStart(2, "0");
-  $("tot").textContent = pad(PROJECTS.length);
-  $("track").innerHTML =
-    `<div class="intro-slide"><p>A few posters and creatives I love. Event campaigns, brand collabs and late-night experiments.</p><div class="arrow">→</div></div>` +
-    PROJECTS.map((p, i) => `
-      <div class="slide" data-img="${p.image}">
-        <div class="pic"><img src="${p.image}" alt="${p.title}" loading="lazy"></div>
-        <div class="cap"><span class="n">${pad(i + 1)}</span><h3>${p.title}</h3><span class="tg">${p.tag}</span><p class="tx">${p.text}</p></div>
-      </div>`).join("");
-
-  const sec = document.querySelector(".hs"), track = $("track"), sticky = document.querySelector(".hs-sticky");
+  const LISTS = { FAVOURITES, BRANDS };
+  const sliders = [...document.querySelectorAll(".hs")].map(sec => {
+    const items = LISTS[sec.dataset.list], track = sec.querySelector(".track"), sticky = sec.querySelector(".hs-sticky");
+    sec.querySelector(".tot").textContent = pad(items.length);
+    track.innerHTML =
+      `<div class="intro-slide"><p>${sec.dataset.intro}</p><div class="arrow">→</div></div>` +
+      items.map((p, i) => `
+        <div class="slide" data-img="${p.image}">
+          <div class="pic"><img src="${p.image}" alt="${p.title}" loading="lazy"></div>
+          <div class="cap"><span class="n">${pad(i + 1)}</span><h3>${p.title}</h3><span class="tg">${p.brand ? "Client: " + p.brand : p.tag}</span><p class="tx">${p.text}</p></div>
+        </div>`).join("");
+    return { sec, items, track, sticky, bar: sec.querySelector(".bar i"), cur: sec.querySelector(".cur") };
+  });
   function sizeHS() {
-    const extra = track.scrollWidth - innerWidth;
-    sec.style.height = (sticky.offsetHeight + Math.max(extra, 0)) + "px";
+    sliders.forEach(s => { s.sec.style.height = (s.sticky.offsetHeight + Math.max(s.track.scrollWidth - innerWidth, 0)) + "px"; });
     moveHS();
   }
   function moveHS() {
-    const extra = Math.max(track.scrollWidth - innerWidth, 0);
-    const start = sec.offsetTop - 62, len = sec.offsetHeight - sticky.offsetHeight;
-    const p = len > 0 ? Math.min(Math.max((scrollY - start) / len, 0), 1) : 0;
-    track.style.transform = `translateX(${-p * extra}px)`;
-    $("bar").style.width = (p * 100) + "%";
-    $("cur").textContent = pad(Math.min(PROJECTS.length, Math.max(1, Math.round(p * (PROJECTS.length - 1)) + 1)));
+    sliders.forEach(s => {
+      const extra = Math.max(s.track.scrollWidth - innerWidth, 0);
+      const start = s.sec.offsetTop - 62, len = s.sec.offsetHeight - s.sticky.offsetHeight;
+      const p = len > 0 ? Math.min(Math.max((scrollY - start) / len, 0), 1) : 0;
+      s.track.style.transform = `translateX(${-p * extra}px)`;
+      s.bar.style.width = (p * 100) + "%";
+      s.cur.textContent = pad(Math.min(s.items.length, Math.max(1, Math.round(p * (s.items.length - 1)) + 1)));
+    });
   }
   addEventListener("scroll", moveHS, { passive: true });
   addEventListener("resize", sizeHS);
