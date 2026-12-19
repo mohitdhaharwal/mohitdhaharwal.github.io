@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Portfolio</title>
+<title>Mohit Dhaharwal — Graphic Designer</title>
+<meta name="description" content="Mohit Dhaharwal, graphic designer obsessed with posters.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -15,46 +16,53 @@
 
 const ME = {
   name:      "Mohit Dhaharwal",
-  bigWord:   "mohit",                       // the giant word on the home screen
-  role:      "Designer & Creator",
+  bigWord:   "mohit",                          // the giant word on the home screen
+  role:      "Graphic Designer",
   location:  "Based in India",
-  email:     "hello@example.com",
-  phone:     "+91 00000 00000",             // leave "" to hide
-  accent:    "#1a1aff",                     // the dot colour
+  instagram: "graphicmohitdhaharwal",          // your Instagram username (no @)
+  email:     "",                               // add your email here, or leave "" to hide
+  accent:    "#1a1aff",                        // the dot colour
 
-  // Small text, top-left of the home screen
-  intro: "Ideas are everywhere. Good work is rare. I make things that are simple, clear and built with care.",
+  intro: "Graphic designer. Poster obsessive. I make the kind of posters people screenshot, share and actually show up for.",
 
-  // Small text, top-middle of the home screen
-  introMore: "I work on design, content and digital projects for people and brands who care about the details. Every project starts with listening and ends with something you are proud to show.",
+  introMore: "Most of my work lives on walls, feeds and phone screens: event posters, campaign drops and social creatives for brands and communities that want to be noticed. Bold type, loud colour, and an idea in every frame.",
 
-  // Big bold statement (use | to break the line)
-  statement: "FIRST AN IDEA,|THEN THE REAL THING.",
+  statement: "POSTERS THAT|MAKE PEOPLE|SHOW UP.",
 
-  about: "Write 2–4 lines about yourself here. What you do, what you love, and what kind of work you want more of.",
+  about: "I'm Mohit, a graphic designer who is really into posters. I've designed hundreds of them: run-club events across Delhi, Mumbai, Bangalore and Ladakh, afterparties, training plans, brand collabs and merch. For me a poster has one job: stop the scroll in half a second, then make you want to be there. I love experimenting with type, texture, pixel grids and colour until a poster feels like it has its own personality.",
 
-  skills: ["Graphic Design", "Video Editing", "Social Media", "Branding", "Photography"],
-
-  socials: [
-    ["Instagram", "https://instagram.com/"],
-    ["LinkedIn",  "https://linkedin.com/"],
-    ["GitHub",    "https://github.com/mohitdhaharwal"],
+  stats: [
+    ["300+", "posters & creatives"],
+    ["5",    "cities designed for"],
+    ["1",    "obsession: posters"],
   ],
+
+  skills: ["Poster Design", "Typography", "Event Campaigns", "Social Creatives", "Brand Identity", "Merch Design", "Photoshop", "Illustrator"],
 };
 
 /* ---------------------------------------------------------------------
-   📁  YOUR PROJECTS
-   To ADD a project: copy one whole line from { to }, paste it below,
-   and change the text. To REMOVE one: delete its line.
-   image: upload the picture to GitHub first, then write its exact name.
-          Use "" if you have no picture.
-   link:  use "" if there is no link.
+   📁  YOUR WORK  (these become the sliding cards)
+   To ADD one: copy a whole line from { to }, paste it below, change the text.
+   To REMOVE one: delete its line.
+   image: upload the picture to GitHub, then write its exact file name.
    --------------------------------------------------------------------- */
 
 const PROJECTS = [
-  { title: "Project One",   year: "2026", text: "One or two lines about what you made and why it was cool.", image: "", link: "" },
-  { title: "Project Two",   year: "2025", text: "One or two lines about what you made and why it was cool.", image: "", link: "" },
-  { title: "Project Three", year: "2025", text: "One or two lines about what you made and why it was cool.", image: "", link: "" },
+  { title: "Peak Unravel",         tag: "Ladakh trip · Event series",  image: "work-01.jpg", text: "Part of a week-long poster series for a run trip to Ladakh. Pixel type and topo lines laid over real mountain photos." },
+  { title: "Julley In",            tag: "Ladakh trip · Teaser",        image: "work-02.jpg", text: "Teaser campaign for the Ladakh trip: a yak in the club tee, with the message spelled out one word per frame." },
+  { title: "9th Station",          tag: "Mumbai · Race afterparty",    image: "work-03.jpg", text: "Chunky type and electric-blue waves for a race afterparty. Built to feel loud before you even read it." },
+  { title: "Beyond 8",             tag: "Mumbai · Nightlife",          image: "work-04.jpg", text: "Pink liquid shapes cutting through party photos, with a minimal type system that lets the energy do the talking." },
+  { title: "Shakeout Run",         tag: "Mumbai · Marathon week",      image: "work-05.jpg", text: "Sunset photography, sharp red stars and heavy condensed type for a pre-marathon shakeout on the beach." },
+  { title: "VDHM 2.0",             tag: "Delhi · Training plan",       image: "work-06.jpg", text: "A pixel-block system for an 8-week half-marathon plan, flexible enough for calendars, dates and launch posts." },
+  { title: "What's Up Witches",    tag: "Delhi · Halloween run",       image: "work-07.jpg", text: "Blackletter type, a hand-drawn witch and full orange for a 3K Halloween night run." },
+  { title: "Shinobi Run 2.0",      tag: "Delhi · Themed run",          image: "work-08.jpg", text: "An anime-inspired 5K. Ornamental type and a warm orange palette with a ninja attitude." },
+  { title: "Sunday Supply",        tag: "Delhi · Brand collab",        image: "work-09.jpg", text: "Soft pinks and a big swooping S for a Sunday 5K with a lifestyle brand." },
+  { title: "Wellness Sundowner",   tag: "Delhi · Brand event",         image: "work-10.jpg", text: "An elegant script on olive tones for an evening wellness event with a tech brand." },
+  { title: "The Ritual",           tag: "Event · Wellness morning",    image: "work-11.jpg", text: "Warm gradients and flowing script that feel like early morning light." },
+  { title: "Bhag Lore",            tag: "Bangalore · Chapter one",     image: "work-12.jpg", text: "A deep-green, cinematic poster to launch the Bangalore chapter." },
+  { title: "Lodhi or Lame",        tag: "Delhi · Community run",       image: "work-13.jpg", text: "Distressed type and sky blue for a Sunday 5K in Lodhi Garden. The headline does the convincing." },
+  { title: "Black Test Run",       tag: "Delhi · Secret series",       image: "work-14.jpg", text: "A stripped-back black series for invite-only runs. Location: undisclosed." },
+  { title: "Sundowner Long Run",   tag: "Bangalore · Long run",        image: "work-15.jpg", text: "A burst graphic and tall condensed type for a 15K evening long run." },
 ];
 
 /* =====================================================================
@@ -70,8 +78,7 @@ const PROJECTS = [
   a { color:inherit; }
   .wrap { padding:0 28px; }
 
-  /* header */
-  header { position:sticky; top:0; z-index:10; background:rgba(255,255,255,.92); backdrop-filter:blur(8px);
+  header { position:sticky; top:0; z-index:20; background:rgba(255,255,255,.92); backdrop-filter:blur(8px);
            display:grid; grid-template-columns:1fr 1fr 1fr; align-items:center; padding:18px 28px; }
   .logo { font-weight:800; font-size:20px; letter-spacing:-.04em; text-transform:lowercase; text-decoration:none; }
   nav { display:flex; gap:28px; font-size:13px; }
@@ -79,16 +86,13 @@ const PROJECTS = [
   nav a:hover { text-decoration:underline; }
   .loc { justify-self:end; font-size:12px; color:var(--muted); }
 
-  /* hero */
   .hero { min-height:calc(100vh - 62px); display:flex; flex-direction:column; justify-content:space-between; padding-top:40px; }
   .hero-top { display:grid; grid-template-columns:1fr 1fr 1fr; gap:28px; font-size:13px; line-height:1.45; }
   .hero-top .lead { font-weight:600; max-width:300px; }
   .hero-top .more { max-width:380px; color:#333; }
   .hero-top .more a { display:inline-block; margin-top:14px; font-weight:600; }
-  .giant { font-weight:800; letter-spacing:-.065em; line-height:.78; text-transform:lowercase; white-space:nowrap;
-           padding-bottom:28px; font-size:20vw; }
+  .giant { font-weight:800; letter-spacing:-.065em; line-height:.78; text-transform:lowercase; white-space:nowrap; padding-bottom:28px; font-size:20vw; }
 
-  /* sections */
   section { padding:110px 0; border-top:1px solid var(--line); }
   .dot { width:28px; height:28px; border-radius:50%; background:var(--accent); display:inline-block; }
   h2 { font-size:clamp(34px,5.4vw,76px); font-weight:800; letter-spacing:-.035em; line-height:.95; text-transform:uppercase; }
@@ -96,43 +100,57 @@ const PROJECTS = [
   .small { font-size:14px; line-height:1.55; color:#333; max-width:440px; }
   .label { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.08em; margin-bottom:18px; }
 
-  /* project list */
-  .list { margin-top:50px; border-top:1px solid var(--line); }
-  .item { border-bottom:1px solid var(--line); }
-  .row { width:100%; background:none; border:0; cursor:pointer; font:inherit; color:inherit; text-align:left;
-         display:grid; grid-template-columns:1fr auto 40px; align-items:center; gap:20px; padding:22px 0; }
-  .row .t { font-size:clamp(18px,2vw,24px); font-weight:600; letter-spacing:-.02em; }
-  .row .y { font-size:13px; color:var(--muted); }
-  .plus { position:relative; width:22px; height:22px; justify-self:end; }
-  .plus::before, .plus::after { content:""; position:absolute; background:var(--accent); transition:transform .3s; }
-  .plus::before { left:0; right:0; top:50%; height:1.5px; transform:translateY(-50%); }
-  .plus::after  { top:0; bottom:0; left:50%; width:1.5px; transform:translateX(-50%); }
-  .item.open .plus::after { transform:translateX(-50%) rotate(90deg); }
-  .row:hover .t { text-decoration:underline; text-underline-offset:4px; }
-  .body { display:grid; grid-template-rows:0fr; transition:grid-template-rows .4s ease; }
-  .item.open .body { grid-template-rows:1fr; }
-  .body > div { overflow:hidden; }
-  .inner { display:grid; grid-template-columns:1fr 1fr; gap:28px; padding:6px 0 30px; }
-  .inner img { width:100%; aspect-ratio:16/10; object-fit:cover; display:block; filter:grayscale(1); transition:filter .4s; }
-  .inner img:hover { filter:none; }
-  .inner .small a { display:inline-block; margin-top:14px; font-weight:600; }
+  /* ---------- horizontal scrolling work ---------- */
+  .hs { padding:0; position:relative; }
+  .hs-sticky { position:sticky; top:62px; height:calc(100vh - 62px); overflow:hidden; display:flex; flex-direction:column; justify-content:center; }
+  .hs-head { display:flex; justify-content:space-between; align-items:flex-end; padding:0 28px 26px; }
+  .hs-count { font-size:13px; color:var(--muted); font-variant-numeric:tabular-nums; }
+  .hs-count b { color:var(--ink); }
+  .track { display:flex; gap:28px; padding:0 28px; will-change:transform; }
+  .track::after { content:""; flex:0 0 1px; }
+  .slide { flex:0 0 auto; width:min(28vw, 40vh); cursor:zoom-in; }
+  .hs-head h2 { font-size:clamp(30px,4vw,58px); }
+  .slide .pic { aspect-ratio:4/5; overflow:hidden; background:#f1f1f1; }
+  .slide img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .6s cubic-bezier(.2,.7,.2,1); }
+  .slide:hover img { transform:scale(1.04); }
+  .slide .cap { display:grid; grid-template-columns:34px 1fr; gap:4px 10px; padding-top:14px; }
+  .slide .n { font-size:12px; color:var(--accent); font-weight:600; padding-top:3px; }
+  .slide h3 { font-size:19px; font-weight:700; letter-spacing:-.02em; }
+  .slide .tg { grid-column:2; font-size:12px; color:var(--muted); }
+  .slide .tx { grid-column:2; font-size:13px; line-height:1.5; color:#333; margin-top:6px; }
+  .intro-slide { flex:0 0 auto; width:min(28vw, 380px); display:flex; flex-direction:column; justify-content:space-between; padding-bottom:20px; }
+  .intro-slide p { font-size:15px; line-height:1.5; color:#333; }
+  .arrow { font-size:56px; font-weight:300; color:var(--accent); }
+  .bar { height:2px; background:var(--line); margin:30px 28px 0; position:relative; }
+  .bar i { position:absolute; left:0; top:0; bottom:0; width:0; background:var(--ink); }
 
-  /* skills */
+  /* lightbox */
+  .lb { position:fixed; inset:0; background:rgba(255,255,255,.97); z-index:50; display:none; align-items:center; justify-content:center; padding:30px; cursor:zoom-out; }
+  .lb.on { display:flex; }
+  .lb img { max-width:100%; max-height:100%; object-fit:contain; box-shadow:0 30px 80px rgba(0,0,0,.15); }
+  .lb span { position:absolute; top:22px; right:28px; font-size:13px; font-weight:600; }
+
+  /* about */
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; margin-top:70px; border-top:1px solid var(--line); padding-top:30px; }
+  .stats b { display:block; font-size:clamp(40px,6vw,84px); font-weight:800; letter-spacing:-.05em; line-height:1; }
+  .stats span { font-size:13px; color:var(--muted); }
   .skills { display:flex; flex-wrap:wrap; gap:10px; margin-top:26px; }
-  .skills span { border:1px solid var(--ink); border-radius:40px; padding:9px 18px; font-size:14px; font-weight:500; }
+  .skills span { border:1px solid var(--ink); border-radius:40px; padding:9px 18px; font-size:14px; font-weight:500; transition:.2s; }
+  .skills span:hover { background:var(--ink); color:#fff; }
 
-  /* steps */
   .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; margin-top:60px; }
   .steps b { display:block; font-size:13px; color:var(--accent); margin-bottom:14px; }
   .steps h3 { font-size:22px; font-weight:700; letter-spacing:-.02em; margin-bottom:10px; }
 
   /* contact */
-  .mail { font-size:clamp(28px,5.5vw,80px); font-weight:800; letter-spacing:-.04em; text-decoration:none; word-break:break-all; }
-  .mail:hover { color:var(--accent); }
-  .socials { display:flex; gap:24px; flex-wrap:wrap; margin-top:40px; font-size:15px; font-weight:600; }
+  .big-link { font-size:clamp(26px,5.6vw,86px); font-weight:800; letter-spacing:-.045em; text-decoration:none; word-break:break-all; line-height:1; }
+  .big-link:hover { color:var(--accent); }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; margin-top:40px; }
+  .btn { display:inline-block; padding:15px 26px; border-radius:40px; font-size:15px; font-weight:600; text-decoration:none; border:1px solid var(--ink); transition:.2s; }
+  .btn.dark { background:var(--ink); color:#fff; }
+  .btn:hover { background:var(--accent); border-color:var(--accent); color:#fff; }
   footer { display:flex; justify-content:space-between; padding:26px 28px; font-size:12px; color:var(--muted); border-top:1px solid var(--line); }
 
-  /* fade-in */
   .reveal { opacity:0; transform:translateY(24px); transition:opacity .8s ease, transform .8s ease; }
   .reveal.in { opacity:1; transform:none; }
 
@@ -140,9 +158,13 @@ const PROJECTS = [
     header { grid-template-columns:1fr auto; }
     .loc { display:none; }
     nav { gap:16px; }
-    .hero-top, .two, .inner, .steps { grid-template-columns:1fr; }
+    .hero-top, .two, .steps { grid-template-columns:1fr; }
     .hero-top > div:empty { display:none; }
     section { padding:80px 0; }
+    .hs { padding:0; }
+    .slide { width:72vw; }
+    .intro-slide { width:60vw; }
+    .stats { grid-template-columns:1fr 1fr 1fr; gap:14px; }
   }
 </style>
 </head>
@@ -158,7 +180,7 @@ const PROJECTS = [
   <div class="hero">
     <div class="hero-top">
       <p class="lead" id="intro"></p>
-      <p class="more"><span id="introMore"></span><br><a href="#about">Read more</a></p>
+      <p class="more"><span id="introMore"></span><br><a href="#work">See the work</a></p>
       <div></div>
     </div>
     <div class="giant" id="giant"></div>
@@ -170,12 +192,20 @@ const PROJECTS = [
       <h2 id="statement"></h2>
     </div>
   </section>
+</div>
 
-  <section id="work" class="reveal">
-    <h2>Work</h2>
-    <div class="list" id="projects"></div>
-  </section>
+<section id="work" class="hs">
+  <div class="hs-sticky">
+    <div class="hs-head">
+      <h2>Selected<br>Work</h2>
+      <div class="hs-count"><b id="cur">01</b> / <span id="tot"></span></div>
+    </div>
+    <div class="track" id="track"></div>
+    <div class="bar"><i id="bar"></i></div>
+  </div>
+</section>
 
+<div class="wrap">
   <section id="about" class="reveal">
     <div class="two">
       <div>
@@ -183,34 +213,36 @@ const PROJECTS = [
         <h2 id="aboutName"></h2>
       </div>
       <div>
-        <p class="small" id="aboutText" style="font-size:17px"></p>
+        <p class="small" id="aboutText" style="font-size:17px;max-width:520px"></p>
         <div class="skills" id="skills"></div>
       </div>
     </div>
+    <div class="stats" id="stats"></div>
   </section>
 
   <section class="reveal">
     <p class="label">How I work</p>
-    <h2>Simple.<br>Clear. Done.</h2>
+    <h2>Idea first.<br>Then make it loud.</h2>
     <div class="steps">
-      <div><b>01</b><h3>Tell me the idea</h3><p class="small">No long brief needed. Tell me what you want and where you're stuck.</p></div>
-      <div><b>02</b><h3>I find the way</h3><p class="small">I look at what you need and plan the simplest way to get there.</p></div>
-      <div><b>03</b><h3>We make it</h3><p class="small">Clear communication, regular updates and a result you'll love.</p></div>
+      <div><b>01</b><h3>Tell me the event</h3><p class="small">What it is, who it's for and the feeling you want. A voice note is enough.</p></div>
+      <div><b>02</b><h3>I find the idea</h3><p class="small">One strong concept, a type system and colours that belong only to this event.</p></div>
+      <div><b>03</b><h3>The full drop</h3><p class="small">Main poster, story, carousel, schedule and "how to register" posts, all matching.</p></div>
     </div>
   </section>
 
   <section id="contact" class="reveal">
     <div class="two" style="margin-bottom:40px">
       <div><span class="dot"></span></div>
-      <h2>Let's work<br>together.</h2>
+      <h2>Got an event?<br>Let's make<br>the poster.</h2>
     </div>
-    <a class="mail" id="mail"></a>
-    <p class="small" id="phone" style="margin-top:16px"></p>
-    <div class="socials" id="socials"></div>
+    <a class="big-link" id="igBig" target="_blank" rel="noopener"></a>
+    <div class="btns" id="btns"></div>
   </section>
 </div>
 
 <footer><span id="copy"></span><a href="#">Back to top ↑</a></footer>
+
+<div class="lb" id="lb"><span>Close ✕</span><img id="lbimg" alt=""></div>
 
 <script>
   const $ = id => document.getElementById(id);
@@ -225,28 +257,58 @@ const PROJECTS = [
   $("aboutName").innerHTML = ME.name.split(" ").join("<br>");
   $("aboutText").textContent = ME.about;
   $("skills").innerHTML = ME.skills.map(s => `<span>${s}</span>`).join("");
-  $("mail").textContent = ME.email; $("mail").href = "mailto:" + ME.email;
-  $("phone").textContent = ME.phone;
-  $("socials").innerHTML = ME.socials.map(s => `<a href="${s[1]}" target="_blank" rel="noopener">${s[0]} ↗</a>`).join("");
+  $("stats").innerHTML = ME.stats.map(s => `<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
   $("copy").textContent = "© " + new Date().getFullYear() + " " + ME.name;
 
-  $("projects").innerHTML = PROJECTS.map(p => `
-    <div class="item">
-      <button class="row"><span class="t">${p.title}</span><span class="y">${p.year || ""}</span><span class="plus"></span></button>
-      <div class="body"><div><div class="inner">
-        ${p.image ? `<img src="${p.image}" alt="${p.title}">` : `<div></div>`}
-        <p class="small">${p.text}${p.link ? `<br><a href="${p.link}" target="_blank" rel="noopener">View project ↗</a>` : ""}</p>
-      </div></div></div>
-    </div>`).join("");
-  document.querySelectorAll(".row").forEach(b => b.onclick = () => b.parentElement.classList.toggle("open"));
+  const ig = "https://www.instagram.com/" + ME.instagram + "/";
+  $("igBig").textContent = "@" + ME.instagram; $("igBig").href = ig;
+  $("btns").innerHTML =
+    `<a class="btn dark" href="https://ig.me/m/${ME.instagram}" target="_blank" rel="noopener">Send me a DM ↗</a>` +
+    `<a class="btn" href="${ig}" target="_blank" rel="noopener">See more on Instagram ↗</a>` +
+    (ME.email ? `<a class="btn" href="mailto:${ME.email}">${ME.email}</a>` : "");
 
-  // make the giant word fill the full width
+  // ---- slides ----
+  const pad = n => String(n).padStart(2, "0");
+  $("tot").textContent = pad(PROJECTS.length);
+  $("track").innerHTML =
+    `<div class="intro-slide"><p>A few posters and creatives I love. Event campaigns, brand collabs and late-night experiments.</p><div class="arrow">→</div></div>` +
+    PROJECTS.map((p, i) => `
+      <div class="slide" data-img="${p.image}">
+        <div class="pic"><img src="${p.image}" alt="${p.title}" loading="lazy"></div>
+        <div class="cap"><span class="n">${pad(i + 1)}</span><h3>${p.title}</h3><span class="tg">${p.tag}</span><p class="tx">${p.text}</p></div>
+      </div>`).join("");
+
+  const sec = document.querySelector(".hs"), track = $("track"), sticky = document.querySelector(".hs-sticky");
+  function sizeHS() {
+    const extra = track.scrollWidth - innerWidth;
+    sec.style.height = (sticky.offsetHeight + Math.max(extra, 0)) + "px";
+    moveHS();
+  }
+  function moveHS() {
+    const extra = Math.max(track.scrollWidth - innerWidth, 0);
+    const start = sec.offsetTop - 62, len = sec.offsetHeight - sticky.offsetHeight;
+    const p = len > 0 ? Math.min(Math.max((scrollY - start) / len, 0), 1) : 0;
+    track.style.transform = `translateX(${-p * extra}px)`;
+    $("bar").style.width = (p * 100) + "%";
+    $("cur").textContent = pad(Math.min(PROJECTS.length, Math.max(1, Math.round(p * (PROJECTS.length - 1)) + 1)));
+  }
+  addEventListener("scroll", moveHS, { passive: true });
+  addEventListener("resize", sizeHS);
+  addEventListener("load", sizeHS);
+  sizeHS();
+
+  // ---- lightbox ----
+  document.querySelectorAll(".slide").forEach(s => s.onclick = () => { $("lbimg").src = s.dataset.img; $("lb").classList.add("on"); });
+  $("lb").onclick = () => $("lb").classList.remove("on");
+  addEventListener("keydown", e => { if (e.key === "Escape") $("lb").classList.remove("on"); });
+
+  // ---- giant word fills the width ----
   function fit() {
     const g = $("giant"); g.style.fontSize = "100px"; g.style.width = "max-content";
     const w = g.parentElement.clientWidth, tw = g.getBoundingClientRect().width;
     g.style.width = ""; g.style.fontSize = (100 * w / tw * 0.98) + "px";
   }
-  document.fonts.ready.then(fit); addEventListener("resize", fit); fit();
+  document.fonts.ready.then(() => { fit(); sizeHS(); }); addEventListener("resize", fit); fit();
 
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add("in"); }), { threshold:.12 });
   document.querySelectorAll(".reveal").forEach(el => io.observe(el));
